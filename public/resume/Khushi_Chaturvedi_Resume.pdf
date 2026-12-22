@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4333 >>
+stream
+BT 0.125 0.125 0.125 rg /F2 22 Tf 52 748 Td (Khushi Chaturvedi) Tj ET
+BT 0.43 0.35 0.58 rg /F1 10.5 Tf 52 728 Td (AI Engineer | Generative AI | Prompt Engineering | Conversational AI) Tj ET
+BT 0.35 0.35 0.35 rg /F1 9.5 Tf 52 711 Td (Gurugram, India  |  chaturvedikhushi634@gmail.com  |  +91 8305770965) Tj ET
+0.85 0.83 0.80 RG 0.7 w 52 696 m 560 696 l S
+BT 0.43 0.35 0.58 rg /F2 10 Tf 52 676 Td (SUMMARY) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9.5 Tf 52 660 Td (AI Engineer with 2+ years of experience across Generative AI, Prompt Engineering, AI training-data) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9.5 Tf 52 646 Td (preparation, conversational AI systems, RAG applications, and real-time voice agent workflows.) Tj ET
+BT 0.43 0.35 0.58 rg /F2 10 Tf 52 618 Td (EXPERIENCE) Tj ET
+BT 0.125 0.125 0.125 rg /F2 10 Tf 52 601 Td (SeekhoBecho  -  AI Engineer / AI Prompt Engineer \(March 2026 - October 2026\)) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 586 Td (- Developed and optimized a real-time AI-powered outbound sales voice agent \(Plivo, Deepgram, Mistral, ElevenLabs\).) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 573 Td (- Designed system prompts, intent-handling logic, dialogue flows, and objection-handling strategies.) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 560 Td (- Improved English and Hinglish conversational behavior, streaming latency, and post-call analysis.) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 547 Td (- Contributed to an interactive AI mascot, chatbot, CRM features, and Meta Lead Ads integration.) Tj ET
+BT 0.125 0.125 0.125 rg /F2 10 Tf 52 525 Td (SoftAge Information Technology  -  AI Training Data & Automation \(November 2024 - March 2026\)) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 510 Td (- Created scenario-based prompts for ACE \(Realtime Computer Autopilot\) across Sheets, Maps, GitHub, and VS Code.) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 497 Td (- Recorded and validated computer-use workflows to minimize irrelevant actions and ensure accuracy.) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 484 Td (- Built Python automation scripts using Selenium and Playwright; handled MySQL rotation and Amazon S3 uploads.) Tj ET
+BT 0.43 0.35 0.58 rg /F2 10 Tf 52 456 Td (SELECTED PROJECTS) Tj ET
+BT 0.125 0.125 0.125 rg /F2 9.8 Tf 52 439 Td (Vivan - Real-Time AI Sales Voice Agent) Tj ET
+BT 0.35 0.35 0.35 rg /F1 8.8 Tf 52 426 Td (CRM -> Plivo -> WebSocket -> Deepgram STT -> Mistral LLM -> ElevenLabs TTS -> Customer) Tj ET
+BT 0.125 0.125 0.125 rg /F2 9.8 Tf 52 407 Td (ACE - Realtime Computer Autopilot \(Training Data, Prompts, Workflow Validation, Automation\)) Tj ET
+BT 0.125 0.125 0.125 rg /F2 9.8 Tf 52 390 Td (AI-Powered Mascot Assistant \(Conversational AI, LLM Integration, Text & Voice Chat\)) Tj ET
+BT 0.125 0.125 0.125 rg /F2 9.8 Tf 52 373 Td (AI-Powered PDF Chat Application \(FastAPI, ChromaDB, Groq LLM, RAG, React, Tailwind CSS, JWT, SQLite\)) Tj ET
+BT 0.125 0.125 0.125 rg /F2 9.8 Tf 52 356 Td (AI-Powered Sales CRM with Meta Lead Ads \(React, Node.js, Webhooks, Duplicate Prevention, CSV Import\)) Tj ET
+BT 0.43 0.35 0.58 rg /F2 10 Tf 52 328 Td (TECHNICAL SKILLS) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 312 Td (Generative AI: LLMs, Prompt Engineering, RAG, Embeddings, Semantic Search, Conversational AI, LLM APIs) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 298 Td (Voice AI: Plivo, Deepgram, ElevenLabs, WebSockets, Speech-to-Text, Text-to-Speech) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 284 Td (Backend & Frontend: Python, FastAPI, Node.js, REST APIs, SQL, React, JavaScript, Tailwind CSS) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 270 Td (Databases: PostgreSQL, MySQL, SQLite, ChromaDB, Pinecone) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9 Tf 52 256 Td (Automation & Tools: LangChain, LangSmith, Selenium, Playwright, Git, GitHub, Amazon S3, Power BI) Tj ET
+BT 0.43 0.35 0.58 rg /F2 10 Tf 52 228 Td (EDUCATION) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9.2 Tf 52 211 Td (MCA - Master of Computer Applications \(Data Science\), ITM University, Gwalior  |  CGPA: 8.8/10) Tj ET
+BT 0.125 0.125 0.125 rg /F1 9.2 Tf 52 196 Td (B.Sc. - Bachelor of Science, Jiwaji University, Gwalior  |  CGPA: 7.68/10) Tj ET
+0.85 0.83 0.80 RG 0.7 w 52 78 m 560 78 l S
+BT 0.5 0.5 0.5 rg /F1 8 Tf 52 62 Td (Starter resume PDF generated from portfolio profile. Replace public/resume/Khushi_Chaturvedi_Resume.pdf anytime.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004635 00000 n 
+0000004705 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4780
+%%EOF

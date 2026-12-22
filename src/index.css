@@ -1,0 +1,198 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-hand: "Caveat", cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #0f0d14;
+  --color-canvas-alt: #15121d;
+  --color-surface: #1b1725;
+  --color-surface-elevated: #221d2e;
+  --color-ink: #f5f1ec;
+  --color-ink-soft: #cdc5d6;
+  --color-muted: #9e95aa;
+  --color-subtle: #786f85;
+  --color-line: rgba(216, 199, 240, 0.12);
+  --color-line-strong: rgba(216, 199, 240, 0.24);
+  --color-accent: #c4b0ec;
+  --color-accent-mid: #9d82da;
+  --color-gold: #e4c393;
+}
+
+@layer base {
+  html {
+    background-color: #0f0d14;
+    color: #f5f1ec;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0f0d14;
+    color: #f5f1ec;
+  }
+
+  ::selection {
+    background-color: rgba(157, 130, 218, 0.35);
+    color: #f5f1ec;
+  }
+}
+
+/* Rich velvety background with subtle atmospheric lighting & micro grain */
+.velvet-bg {
+  position: relative;
+  background-color: #0f0d14;
+  background-image:
+    radial-gradient(ellipse 75% 50% at 15% -5%, rgba(145, 114, 214, 0.16), transparent 60%),
+    radial-gradient(ellipse 65% 45% at 88% 8%, rgba(228, 195, 147, 0.1), transparent 55%),
+    radial-gradient(rgba(245, 241, 236, 0.03) 1px, transparent 0);
+  background-size: 100% 100%, 100% 100%, 34px 34px;
+}
+
+/* Ambient drifting glow orbs */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -22px, 0) scale(1.06);
+  }
+}
+
+@keyframes floatSlowReverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-20px, 16px, 0) scale(1.05);
+  }
+}
+
+.orb-primary {
+  animation: floatSlow 14s ease-in-out infinite;
+}
+
+.orb-secondary {
+  animation: floatSlowReverse 18s ease-in-out infinite;
+}
+
+/* Shimmering editorial serif accent text */
+@keyframes shimmerText {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text-luminous {
+  background: linear-gradient(120deg, #e4c393 0%, #c4b0ec 48%, #f5f1ec 82%, #e4c393 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerText 8s ease-in-out infinite;
+}
+
+/* Slow editorial focus marquee */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 36s linear infinite;
+}
+
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Subtle glass card base */
+.glass-card {
+  background: linear-gradient(
+    180deg,
+    rgba(32, 27, 44, 0.82) 0%,
+    rgba(23, 19, 32, 0.92) 100%
+  );
+  border: 1px solid rgba(216, 199, 240, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 20px 50px -28px rgba(0, 0, 0, 0.65);
+}
+
+/* Custom hairline scrollbars */
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(196, 176, 236, 0.28);
+  border-radius: 9999px;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(196, 176, 236, 0.45);
+}
+
+/* Animated nav underline */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 1.5px;
+  width: 100%;
+  background: linear-gradient(90deg, #c4b0ec, #e4c393);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after,
+.nav-link[data-active="true"]::after {
+  transform: scaleX(1);
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid #c4b0ec;
+  outline-offset: 2px;
+}
+
+/* Subtle section divider glow */
+.divider-glow {
+  border-top: 1px solid rgba(216, 199, 240, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orb-primary,
+  .orb-secondary,
+  .text-luminous,
+  .marquee-track {
+    animation: none;
+  }
+}
